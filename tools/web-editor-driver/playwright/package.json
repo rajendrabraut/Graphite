@@ -12,7 +12,7 @@
 		"fix": "node ../../../frontend/node_modules/eslint/bin/eslint.js --fix"
 	},
 	"dependencies": {
-		"playwright-core": "^1.63.0"
+		"playwright-core": "^1.66.1"
 	},
 	"homepage": "https://graphite.art",
 	"license": "MIT OR Apache-2.0",
