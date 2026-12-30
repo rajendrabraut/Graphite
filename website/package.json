@@ -16,11 +16,11 @@
 		"fix": "node ../frontend/node_modules/eslint/bin/eslint.js --fix"
 	},
 	"devDependencies": {
-		"sass": "1.99.0",
-		"tar": "^7.5.13"
+		"sass": "1.109.0",
+		"tar": "^7.5.24"
 	},
 	"dependencies": {
-		"@fontsource-variable/inter": "^5.2.8",
-		"@fontsource/bona-nova": "^5.2.8"
+		"@fontsource-variable/inter": "^6.0.1",
+		"@fontsource/bona-nova": "^6.0.1"
 	}
 }
